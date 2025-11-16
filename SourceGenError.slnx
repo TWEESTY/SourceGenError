@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SourceGenError/SourceGenError.csproj">
+    <Deploy />
+  </Project>
+</Solution>
